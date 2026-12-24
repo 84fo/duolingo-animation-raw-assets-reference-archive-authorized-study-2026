@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/sdui_animation" android:layout_width="wrap_content" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <android.widget.ImageView android:id="@id/imageBoundPlaceholderHorizontal" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="match_parent" android:src="@drawable/widget_animated_vector_popsicle_duo" android:adjustViewBounds="true" />
+    <ProgressBar android:layout_width="wrap_content" android:layout_height="match_parent" android:indeterminateDrawable="@drawable/widget_animated_vector_popsicle_duo" android:indeterminateBehavior="repeat" android:layout_alignStart="@id/imageBoundPlaceholderHorizontal" android:layout_alignEnd="@id/imageBoundPlaceholderHorizontal" />
+</RelativeLayout>

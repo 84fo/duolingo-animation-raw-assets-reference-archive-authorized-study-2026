@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <objectAnimator android:interpolator="@android:anim/linear_interpolator" android:duration="3000" android:repeatCount="infinite" android:repeatMode="restart" android:valueType="floatType">
+        <propertyValuesHolder android:propertyName="translateY">
+            <keyframe android:value="-125" android:fraction="0.0" />
+            <keyframe android:value="0" android:fraction="1.0" />
+        </propertyValuesHolder>
+    </objectAnimator>
+</set>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set android:ordering="sequentially"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <set android:ordering="together">
+        <objectAnimator android:interpolator="@android:anim/accelerate_decelerate_interpolator" android:duration="@integer/dot_middle_animation_step_ms" android:valueFrom="@dimen/dot_middle_animation_small_size" android:valueTo="@dimen/dot_middle_animation_full_size" android:valueType="floatType" android:propertyName="scaleX" />
+        <objectAnimator android:interpolator="@android:anim/accelerate_decelerate_interpolator" android:duration="@integer/dot_middle_animation_step_ms" android:valueFrom="@dimen/dot_middle_animation_small_size" android:valueTo="@dimen/dot_middle_animation_full_size" android:valueType="floatType" android:propertyName="scaleY" />
+    </set>
+    <set android:ordering="together">
+        <objectAnimator android:interpolator="@android:anim/accelerate_decelerate_interpolator" android:duration="@integer/dot_middle_animation_step_ms" android:valueFrom="@dimen/dot_middle_animation_full_size" android:valueTo="@dimen/dot_middle_animation_small_size" android:valueType="floatType" android:propertyName="scaleX" />
+        <objectAnimator android:interpolator="@android:anim/accelerate_decelerate_interpolator" android:duration="@integer/dot_middle_animation_step_ms" android:valueFrom="@dimen/dot_middle_animation_full_size" android:valueTo="@dimen/dot_middle_animation_small_size" android:valueType="floatType" android:propertyName="scaleY" />
+    </set>
+    <objectAnimator android:duration="@integer/dot_middle_animation_step_ms" android:valueFrom="@dimen/dot_middle_animation_small_size" android:valueTo="@dimen/dot_middle_animation_small_size" android:valueType="floatType" android:propertyName="scaleX" />
+</set>

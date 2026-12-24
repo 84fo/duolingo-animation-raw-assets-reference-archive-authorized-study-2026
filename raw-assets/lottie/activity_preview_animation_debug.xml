@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:padding="@dimen/duoSpacing16" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.duolingo.core.animation.view.lottie.LottieAnimationView android:id="@id/animationView" android:layout_width="260.0dp" android:layout_height="260.0dp" android:layout_marginTop="@dimen/duoSpacing48" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/frameContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/duoSpacing16" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/animationView">
+        <com.duolingo.core.design.juicy.ui.JuicyTextView android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/debug_preview_animation_current_frame" android:layout_weight="1.0" android:layout_marginEnd="@dimen/duoSpacing8" style="@style/H2" />
+        <com.duolingo.core.design.juicy.ui.JuicyTextView android:id="@id/currentFrame" android:layout_width="wrap_content" android:layout_height="wrap_content" android:alpha="0.5" style="@style/H2" />
+    </LinearLayout>
+    <SeekBar android:id="@id/seekBar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/duoSpacing16" android:max="100" android:progress="0" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/frameContainer" />
+    <FrameLayout android:id="@id/playButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/duoSpacing16" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/seekBar">
+        <com.duolingo.core.design.juicy.ui.JuicyButton android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/SolidButton" />
+        <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@id/imageView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/animation_preview_pause" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

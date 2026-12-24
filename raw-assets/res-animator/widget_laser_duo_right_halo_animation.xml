@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <objectAnimator android:duration="1700" android:repeatCount="infinite" android:repeatMode="restart" android:valueType="floatType">
+        <propertyValuesHolder android:propertyName="fillAlpha">
+            <keyframe android:value="0.55" android:fraction="0.0" />
+            <keyframe android:value="0.55" android:fraction="0.4705" />
+            <keyframe android:value="0.55" android:fraction="0.647" />
+            <keyframe android:value="1" android:fraction="0.8235" />
+            <keyframe android:value="0.55" android:fraction="1.0" />
+        </propertyValuesHolder>
+    </objectAnimator>
+    <objectAnimator android:duration="1700" android:repeatCount="infinite" android:repeatMode="restart" android:valueType="floatType">
+        <propertyValuesHolder android:propertyName="strokeAlpha">
+            <keyframe android:value="0.55" android:fraction="0.0" />
+            <keyframe android:value="0.55" android:fraction="0.4705" />
+            <keyframe android:value="0.55" android:fraction="0.647" />
+            <keyframe android:value="1" android:fraction="0.8235" />
+            <keyframe android:value="0.55" android:fraction="1.0" />
+        </propertyValuesHolder>
+    </objectAnimator>
+</set>

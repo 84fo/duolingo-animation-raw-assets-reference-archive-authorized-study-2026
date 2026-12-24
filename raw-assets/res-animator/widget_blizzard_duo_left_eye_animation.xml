@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <objectAnimator android:interpolator="@android:anim/linear_interpolator" android:duration="3500" android:repeatCount="infinite" android:repeatMode="restart" android:valueType="floatType">
+        <propertyValuesHolder android:propertyName="translateX">
+            <keyframe android:value="0" android:fraction="0.0" />
+            <keyframe android:value="0" android:fraction="0.714285" />
+            <keyframe android:value="3" android:fraction="0.77143" />
+            <keyframe android:value="3" android:fraction="0.94285" />
+            <keyframe android:value="0" android:fraction="1.0" />
+        </propertyValuesHolder>
+    </objectAnimator>
+    <objectAnimator android:interpolator="@android:anim/linear_interpolator" android:duration="3500" android:repeatCount="infinite" android:repeatMode="restart" android:valueType="floatType">
+        <propertyValuesHolder android:propertyName="translateY">
+            <keyframe android:value="0" android:fraction="0.0" />
+            <keyframe android:value="0" android:fraction="0.714285" />
+            <keyframe android:value="2" android:fraction="0.77143" />
+            <keyframe android:value="2" android:fraction="0.94285" />
+            <keyframe android:value="0" android:fraction="1.0" />
+        </propertyValuesHolder>
+    </objectAnimator>
+</set>
